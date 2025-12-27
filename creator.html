@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Local Film Documentation • Web Creator</title>
+
+  <style>
+    :root{
+      --beige-1:#f2f1ef; --beige-2:#d8d6d3; --beige-3:#b7ae9f;
+      --brown-1:#7a5c44; --brown-2:#5a4334; --brown-3:#3e3027;
+      --brown-4:#2a1f19; --brown-5:#16100c;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--beige-1);
+      background:
+        linear-gradient(rgba(22,16,12,.85), rgba(22,16,12,.92)),
+        url("https://i0.wp.com/news.lindelatravel.com/wp-content/uploads/2024/05/philippine-flags.png?fit=800%2C450&ssl=1");
+      background-size:cover; background-position:center; background-attachment:fixed;
+    }
+    nav{
+      background:rgba(62,48,39,.88); backdrop-filter: blur(6px);
+      padding:14px; text-align:center; border-bottom:1px solid rgba(255,255,255,.15);
+      position:sticky; top:0;
+    }
+    nav a{
+      color:var(--beige-1); text-decoration:none; margin:0 10px; font-size:14px;
+      padding:8px 12px; border-radius:10px; display:inline-block;
+      border:1px solid rgba(255,255,255,.10); background: rgba(0,0,0,.10);
+    }
+    nav a:hover{ background:var(--brown-1); }
+    nav a.active{ background: var(--brown-1); border-color: rgba(255,255,255,.18); }
+
+    .wrap{max-width:1100px;margin:0 auto;padding:24px 16px 60px;}
+    section{
+      margin:70px auto; padding:34px;
+      background:rgba(62,48,39,.78);
+      border-radius:18px; border:1px solid rgba(255,255,255,.10);
+      max-width:900px;
+    }
+    h1,h2,h3{color:var(--beige-1); margin:0 0 10px;}
+    p{color:var(--beige-2); line-height:1.7; margin:0 0 12px;}
+    .box{
+      background:rgba(42,31,25,.90);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:16px;
+      padding:16px;
+      margin-top:12px;
+      color: var(--beige-2);
+      font-size:13px;
+      line-height:1.7;
+    }
+    .badge{
+      display:inline-block;
+      padding:2px 8px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.18);
+      color: var(--beige-1);
+      font-size:12px;
+      margin: 0 4px;
+    }
+    footer{ text-align:center; color:var(--beige-3); font-size:13px; padding:30px 0 10px; }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="films.html">Films</a>
+    <a class="active" href="creator.html">Web Creator</a>
+  </nav>
+
+  <div class="wrap">
+    <section>
+      <h2>Web Creator</h2>
+      <p>
+        Website created for section film documentation. Built using HTML & CSS and hosted on GitHub Pages.
+      </p>
+
+      <div class="box">
+        <b>How to update films:</b><br>
+        1) Upload video to Google Drive<br>
+        2) Set sharing to <span class="badge">Anyone with the link</span> → <span class="badge">Viewer</span><br>
+        3) Copy the link and convert it to <span class="badge">/preview</span><br>
+        4) Paste it into <span class="badge">films.html</span> inside the iframe
+      </div>
+    </section>
+
+    <footer>© 2025 Local Film Documentation • Philippines</footer>
+  </div>
+</body>
+</html>

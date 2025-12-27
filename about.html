@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Local Film Documentation • About</title>
+
+  <style>
+    :root{
+      --beige-1:#f2f1ef; --beige-2:#d8d6d3; --beige-3:#b7ae9f;
+      --brown-1:#7a5c44; --brown-2:#5a4334; --brown-3:#3e3027;
+      --brown-4:#2a1f19; --brown-5:#16100c;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--beige-1);
+      background:
+        linear-gradient(rgba(22,16,12,.85), rgba(22,16,12,.92)),
+        url("https://i0.wp.com/news.lindelatravel.com/wp-content/uploads/2024/05/philippine-flags.png?fit=800%2C450&ssl=1");
+      background-size:cover; background-position:center; background-attachment:fixed;
+    }
+    nav{
+      background:rgba(62,48,39,.88); backdrop-filter: blur(6px);
+      padding:14px; text-align:center; border-bottom:1px solid rgba(255,255,255,.15);
+      position:sticky; top:0;
+    }
+    nav a{
+      color:var(--beige-1); text-decoration:none; margin:0 10px; font-size:14px;
+      padding:8px 12px; border-radius:10px; display:inline-block;
+      border:1px solid rgba(255,255,255,.10); background: rgba(0,0,0,.10);
+    }
+    nav a:hover{ background:var(--brown-1); }
+    nav a.active{ background: var(--brown-1); border-color: rgba(255,255,255,.18); }
+
+    .wrap{max-width:1100px;margin:0 auto;padding:24px 16px 60px;}
+    section{
+      margin:70px auto; padding:34px;
+      background:rgba(62,48,39,.78);
+      border-radius:18px; border:1px solid rgba(255,255,255,.10);
+      max-width:900px;
+    }
+    h1,h2,h3{color:var(--beige-1); margin:0 0 10px;}
+    p{color:var(--beige-2); line-height:1.7; margin:0 0 12px;}
+    footer{ text-align:center; color:var(--beige-3); font-size:13px; padding:30px 0 10px; }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a class="active" href="about.html">About</a>
+    <a href="films.html">Films</a>
+    <a href="creator.html">Web Creator</a>
+  </nav>
+
+  <div class="wrap">
+    <section>
+      <h2>About Us</h2>
+      <p>
+        We are a section focused on creating and documenting local Philippine films.
+        Our work highlights stories rooted in community, culture, and lived experience.
+      </p>
+      <p>
+        This website serves as our official portfolio and archive — a space where our films
+        can be viewed, preserved, and shared for academic and creative purposes.
+      </p>
+    </section>
+
+    <footer>© 2025 Local Film Documentation • Philippines</footer>
+  </div>
+</body>
+</html>

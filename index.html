@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Local Film Documentation • Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+:root{
+  --beige-1:#f2f1ef;
+  --beige-2:#d8d6d3;
+  --beige-3:#b7ae9f;
+  --brown-1:#7a5c44;
+  --brown-2:#5a4334;
+  --brown-3:#3e3027;
+  --brown-4:#2a1f19;
+  --brown-5:#16100c;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  padding-top:90px; /* space so fixed nav doesn't cover content */
+  font-family: Arial, Helvetica, sans-serif;
+  color:var(--beige-1);
+  background:
+    linear-gradient(rgba(22,16,12,.80), rgba(22,16,12,.90)),
+    url("https://i0.wp.com/news.lindelatravel.com/wp-content/uploads/2024/05/philippine-flags.png?fit=800%2C450&ssl=1");
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+}
+
+/* NAV (super visible, on top of everything) */
+nav{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:999999;
+  background:#3e3027;
+  padding:18px 10px;
+  text-align:center;
+  border-bottom:4px solid #b7ae9f;
+}
+
+nav a{
+  display:inline-block;
+  color:#f2f1ef;
+  text-decoration:none;
+  margin:6px 10px;
+  font-size:15px;
+  padding:10px 14px;
+  border-radius:12px;
+  background:#5a4334;
+  border:1px solid #b7ae9f;
+}
+
+nav a:hover{ background:#7a5c44; }
+
+.wrap{
+  max-width:1100px;
+  margin:0 auto;
+  padding:24px 16px 60px;
+}
+
+section{
+  margin:26px auto;
+  padding:28px;
+  background:rgba(62,48,39,.85);
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,.12);
+}
+
+h1,h2{
+  margin:0 0 12px;
+  color:var(--beige-1);
+}
+p{
+  margin:0 0 10px;
+  color:var(--beige-2);
+  line-height:1.6;
+}
+
+.hero h1{ font-size:40px; }
+
+.btn{
+  display:inline-block;
+  margin-top:14px;
+  padding:12px 18px;
+  background:var(--brown-1);
+  color:var(--beige-1);
+  text-decoration:none;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,.15);
+}
+.btn:hover{ background:var(--brown-2); }
+
+.filmGrid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap:16px;
+  margin-top:14px;
+}
+
+.filmCard{
+  background:rgba(42,31,25,.95);
+  padding:16px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,.12);
+}
+
+iframe{
+  width:100%;
+  height:180px;
+  border:none;
+  border-radius:10px;
+  margin:10px 0;
+  background:black;
+}
+
+footer{
+  text-align:center;
+  color:var(--beige-3);
+  font-size:13px;
+  padding:30px 0 10px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="films.html">Films</a>
+  <a href="creator.html">Web Creator</a>
+</nav>
+
+<div class="wrap">
+
+  <section class="hero">
+    <h1>Local Film Documentation</h1>
+    <p>
+      A Philippine section portfolio showcasing local films, documentaries, and creative works.
+      Warm brown palette + PH flag background.
+    </p>
+    <a class="btn" href="films.html">Browse Films</a>
+  </section>
+
+  <section>
+    <h2>Did You Know?</h2>
+    <p id="trivia">Loading trivia…</p>
+  </section>
+
+  <section>
+    <h2>Latest Films</h2>
+    <p style="color:var(--beige-3);margin-top:-4px;">Edit the films below in your <b>films.html</b> later.</p>
+    <div id="latest" class="filmGrid"></div>
+  </section>
+
+  <footer>© 2025 Local Film Documentation • Philippines</footer>
+</div>
+
+<script>
+/* TEMP SAMPLE FILMS (we'll sync to films.html next after your tabs work) */
+const FILMS = [
+  {
+    title:"Sample Film",
+    year:"2024",
+    description:"Replace this with your film description.",
+    driveEmbed:"https://drive.google.com/file/d/FILE_ID/preview"
+  },
+  {
+    title:"Second Film",
+    year:"2025",
+    description:"Another sample film entry.",
+    driveEmbed:"https://drive.google.com/file/d/FILE_ID/preview"
+  }
+];
+
+const trivia = [
+  "The Philippines has over 7,000 islands, offering endless film locations.",
+  "Filipino films often highlight family, community, and resilience.",
+  "Local festivals provide vibrant backdrops for documentaries and shorts."
+];
+
+document.getElementById("trivia").textContent =
+  trivia[Math.floor(Math.random()*trivia.length)];
+
+const latest = document.getElementById("latest");
+FILMS.forEach(f=>{
+  const div=document.createElement("div");
+  div.className="filmCard";
+  div.innerHTML=`
+    <h3>${f.title} (${f.year})</h3>
+    <iframe src="${f.driveEmbed}" allow="autoplay"></iframe>
+    <p>${f.description}</p>
+  `;
+  latest.appendChild(div);
+});
+</script>
+
+</body>
+</html>
